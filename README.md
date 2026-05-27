@@ -42,9 +42,9 @@ The platform includes:
 ## Setup Steps
 
 📸 Screenshots:
-```
+
 ![Setup](./screenshots/setup/setup.png)
-```
+
 
 ---
 
@@ -55,11 +55,11 @@ eksctl create cluster --name observability-cluster --region us-east-1 --nodegrou
 ```
 
 📸 Screenshot:
-```
+
 ![EKS Cluster Created](./screenshots/eks/eks-cluster-created.png)
 
 ![Kubectl Pods](./screenshots/eks/kubectl-get-pods.png)
-```
+
 
 ---
 
@@ -75,10 +75,10 @@ helm install observability prometheus-community/kube-prometheus-stack --namespac
 ```
 
 📸 Screenshots:
-```
+
 ![Grafana Dashboard](./screenshots/grafana/grafana-dashboard.png)
 ![CPU Metrics](./screenshots/grafana/cpu-check.png)
-```
+
 
 ---
 
@@ -94,9 +94,9 @@ kubectl get secret observability-grafana -n monitoring -o jsonpath="{.data.admin
 ```
 
 📸 Screenshot:
-```
+
 ![Grafana Dashboard](./screenshots/grafana/grafana-dashboard.png)
-```
+
 
 ---
 
@@ -110,10 +110,10 @@ kubectl scale deployment nginx --replicas=5
 Used this to generate load and observe metrics in Grafana.
 
 📸 Screenshot:
-```
+
 ![Scale Up](./screenshots/grafana/scale-up.png)
 ![CPU Metrics 2](./screenshots/grafana/cpu-check-2.png)
-```
+
 
 ---
 
@@ -129,10 +129,10 @@ helm install aws-for-fluent-bit aws/aws-for-fluent-bit --namespace amazon-cloudw
 ```
 
 📸 Screenshots:
-```
+
 ![Fluent Bit Pods](./screenshots/logs/fluentbit-pods.png)
 
-```
+
 
 ---
 
@@ -159,12 +159,12 @@ kubectl logs nginx-pod
 ```
 
 📸 Screenshot:
-```
+
 
 ![Pod Logs 1](./screenshots/logs/pod-logs-1.png)
 ![Pod Logs 2](./screenshots/logs/pod-logs-2.png)
 
-```
+
 
 ---
 
